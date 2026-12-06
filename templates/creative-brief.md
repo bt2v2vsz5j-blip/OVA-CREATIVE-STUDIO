@@ -1,0 +1,21 @@
+# Creative Brief Template
+
+- Project / brand:
+- Deliverable:
+- Objective:
+- Audience:
+- Product / subject:
+- Non-negotiable visual details:
+- Platform:
+- Aspect ratio:
+- Duration:
+- Language / dialect:
+- Mood:
+- Realism / style:
+- Reference links:
+- Available tools:
+- Device constraints:
+- Budget / free-only:
+- Commercial-use requirement:
+- Deadline:
+- Call to action:
