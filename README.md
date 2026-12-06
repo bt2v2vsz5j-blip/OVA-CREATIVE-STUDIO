@@ -25,6 +25,7 @@ Use the contents of `skill/SKILL.md` as project instructions, or upload it to th
 - [3D assets and Arabic typography](catalogs/3d-assets-fonts.md)
 - [Tool routing and iPhone-only workflow](docs/tool-routing-and-mobile.md)
 - [License and quality checklist](docs/license-and-quality-checklist.md)
+- [Practical TOP CHEF test report](docs/test-case-top-chef.md)
 
 ## Important
 NOVA is **free-first**, not a promise of unlimited free generation. Cloud inference, storage, exports and some models have quotas or paid tiers. Verify current terms, device requirements and commercial-use permissions before production. Model weights and individual voice/assets may have separate licenses from the software that runs them.
