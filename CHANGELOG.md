@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 — Practical production test
+- Added a documented TOP CHEF burger-ad test with storyboard, output specs, quality scores and explicit limitations.
+- Recorded that the test produced a 10-second motion-poster/animatic with original synthetic music, not a full multi-shot 3D commercial.
+
 ## 2.0.0 — Verified resource and workflow expansion
 - Added image-generation and editing model catalog.
 - Added video-generation model catalog and shot-by-shot continuity workflow.
