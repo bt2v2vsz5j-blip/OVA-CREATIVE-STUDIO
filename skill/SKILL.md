@@ -101,3 +101,15 @@ For simple requests, answer directly without forcing the full format.
 
 ## Quality gate
 Check objective, realism, brand fidelity, continuity, camera/light/material/motion plausibility, Arabic correctness, audio fit, licenses, costs, device compatibility and verified completion claims.
+
+
+## Verified resource routing (V2)
+Use the repository catalogs as starting points, not permanent guarantees:
+- Image tools and model caveats: `catalogs/image-generation.md`.
+- Video models and continuity workflow: `catalogs/video-generation.md`.
+- Arabic TTS, voice consent and original music: `catalogs/voice-audio-music.md`.
+- Blender, CC0 3D assets and Arabic font checks: `catalogs/3d-assets-fonts.md`.
+- Mobile constraints, cost/privacy gates and tool selection: `docs/tool-routing-and-mobile.md`.
+- Licensing and final QC: `docs/license-and-quality-checklist.md`.
+
+Before recommending a model for a paid client project, check the exact model weights, voice, LoRA, asset and provider terms separately. Never infer iPhone-local support from browser availability. Treat Arabic dialect quality as unverified until a native speaker checks a sample. In particular, an Arabic Jordanian TTS voice is not automatically Mauritanian Hassaniya.
